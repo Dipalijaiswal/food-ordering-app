@@ -2,7 +2,7 @@
 
 ### Online Food Ordering Website
 
-A food ordering web application developed using Angular. This project was created during my learning journey to understand frontend development and build an interactive food ordering interface.
+A frontend food ordering web application developed as an academic project during my Bachelor of Computer Applications (BCA). Built using Angular 18, TypeScript, HTML, and CSS, this project helped me gain practical experience in frontend web development.
 
 **🌐 Live Demo:** [Visit Food Ordering App](https://food-ordering-app-birw.vercel.app/)
 
@@ -25,9 +25,11 @@ A food ordering web application developed using Angular. This project was create
 
 ## Introduction
 
-Food Ordering App is a frontend web application built with Angular. It provides a user-friendly interface for exploring food items and navigating a food ordering website.
+Food Ordering App is an academic project developed during my Bachelor of Computer Applications (BCA) using Angular 18, TypeScript, HTML, and CSS.
 
-This project helped me understand Angular fundamentals, component-based development, and frontend application structure.
+The project helped me gain practical experience in frontend web development, understand Angular fundamentals, and learn how to build a structured and interactive web application.
+
+It was an important part of my learning journey as a computer application student.
 
 ## Features
 
@@ -65,19 +67,19 @@ FoodOrdering/
 
 ## Installation
 
-**1. Clone the repository**
+**Step 1: Clone the repository**
 
 ```bash
 git clone https://github.com/Dipalijaiswal/food-ordering-app.git
 ```
 
-**2. Open the project folder**
+**Step 2: Open the project folder**
 
 ```bash
 cd food-ordering-app
 ```
 
-**3. Install dependencies**
+**Step 3: Install dependencies**
 
 ```bash
 npm install
@@ -107,14 +109,15 @@ The application automatically reloads when source files are changed.
 - Improved HTML and CSS skills.
 - Learned frontend project organization.
 - Practiced deploying applications using Vercel.
+- Gained experience managing code with GitHub.
 
 ## Author
 
 **Dipali Jaiswal**
 
-MCA Candidate | Aspiring Full Stack Developer
+BCA Graduate | MCA Candidate | Aspiring Full Stack Developer
 
-Interested in frontend development, full-stack development, and building practical web applications.
+Interested in frontend development, full-stack development, problem-solving, and building practical web applications.
 
 ### Connect With Me
 
