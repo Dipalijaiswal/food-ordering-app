@@ -119,11 +119,12 @@ BCA Graduate | MCA Candidate | Aspiring Full Stack Developer
 
 Interested in frontend development, full-stack development, problem-solving, and building practical web applications.
 
-### Connect With Me
+## 🤝 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
-- 💻 [GitHub](https://github.com/Dipalijaiswal)
-- 💻 LeetCode: Dipali Jaiswal
+- 🐙 [GitHub](https://github.com/Dipalijaiswal)
+- 💻 [LeetCode: Dipali Jaiswal](https://leetcode.com/u/dipalijaiswal098/)
+
 
 ---
 
