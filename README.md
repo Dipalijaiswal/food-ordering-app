@@ -1,27 +1,128 @@
-# FoodOrdering
+# 🍔 Food Ordering App
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.9.
+### Online Food Ordering Website
 
-## Development server
+A food ordering web application developed using Angular. This project was created during my learning journey to understand frontend development and build an interactive food ordering interface.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+**🌐 Live Demo:** [Visit Food Ordering App](https://food-ordering-app-birw.vercel.app/)
 
-## Code scaffolding
+**💻 GitHub Repository:** [View Source Code](https://github.com/Dipalijaiswal/food-ordering-app)
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 📌 Table of Contents
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- [Introduction](#introduction)
+- [Features](#features)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Installation](#installation)
+- [Running the Application](#running-the-application)
+- [Learning Outcomes](#learning-outcomes)
+- [Author](#author)
 
-## Running unit tests
+---
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Introduction
 
-## Running end-to-end tests
+Food Ordering App is a frontend web application built with Angular. It provides a user-friendly interface for exploring food items and navigating a food ordering website.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+This project helped me understand Angular fundamentals, component-based development, and frontend application structure.
 
-## Further help
+## Features
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Food ordering website interface.
+- Food item display.
+- Category-based navigation.
+- User-friendly layout.
+- Angular component-based structure.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Angular 18 | Frontend framework |
+| TypeScript | Application logic |
+| HTML5 | Website structure |
+| CSS3 | Styling |
+| Vercel | Deployment |
+| Git & GitHub | Version control |
+
+## Project Structure
+
+```text
+FoodOrdering/
+│
+├── dataconnect/
+├── food-ordering/
+├── public/
+├── src/
+├── angular.json
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+## Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Dipalijaiswal/food-ordering-app.git
+```
+
+**2. Open the project folder**
+
+```bash
+cd food-ordering-app
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+## Running the Application
+
+Start the Angular development server:
+
+```bash
+ng serve
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:4200/
+```
+
+The application automatically reloads when source files are changed.
+
+## Learning Outcomes
+
+- Learned Angular fundamentals.
+- Practiced TypeScript.
+- Understood component-based development.
+- Improved HTML and CSS skills.
+- Learned frontend project organization.
+- Practiced deploying applications using Vercel.
+
+## Author
+
+**Dipali Jaiswal**
+
+MCA Candidate | Aspiring Full Stack Developer
+
+Interested in frontend development, full-stack development, and building practical web applications.
+
+### Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
+- 💻 [GitHub](https://github.com/Dipalijaiswal)
+
+---
+
+**Built with ❤️ by Dipali Jaiswal**
+
+🚀 Learn • Build • Innovate
